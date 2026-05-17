@@ -1,0 +1,4 @@
+model,accuracy,precision_macro,recall_macro,f1_macro
+Logistic Regression (TF-IDF),1.0,1.0,1.0,1.0
+Naive Bayes (Bag of Words),1.0,1.0,1.0,1.0
+LSTM (Tokenizer sequences),1.0,1.0,1.0,1.0

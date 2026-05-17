@@ -1,0 +1,83 @@
+SAMPLE PREDICTIONS - LSTM model on held-out test set
+========================================================================
+
+[OK] Message  : like new payment easy use ticket number
+     Actual   : positive
+     Predicted: positive
+------------------------------------------------------------------------
+[OK] Message  : great service clear communication support team
+     Actual   : positive
+     Predicted: positive
+------------------------------------------------------------------------
+[OK] Message  : refund pending experience frustrating
+     Actual   : negative
+     Predicted: negative
+------------------------------------------------------------------------
+[OK] Message  : app crashes try use analytics
+     Actual   : negative
+     Predicted: negative
+------------------------------------------------------------------------
+[OK] Message  : response team helpful professional
+     Actual   : positive
+     Predicted: positive
+------------------------------------------------------------------------
+[OK] Message  : explain difference plans
+     Actual   : neutral
+     Predicted: neutral
+------------------------------------------------------------------------
+[OK] Message  : like new video easy use
+     Actual   : positive
+     Predicted: positive
+------------------------------------------------------------------------
+[OK] Message  : like new report download easy use
+     Actual   : positive
+     Predicted: positive
+------------------------------------------------------------------------
+[OK] Message  : explain difference plans
+     Actual   : neutral
+     Predicted: neutral
+------------------------------------------------------------------------
+[OK] Message  : want understand warranty terms product
+     Actual   : neutral
+     Predicted: neutral
+------------------------------------------------------------------------
+[OK] Message  : refund process fast convenient appreciate quick response
+     Actual   : positive
+     Predicted: positive
+------------------------------------------------------------------------
+[OK] Message  : satisfied plan recommend ticket number
+     Actual   : positive
+     Predicted: positive
+------------------------------------------------------------------------
+[OK] Message  : need information payment process respond soon possible
+     Actual   : neutral
+     Predicted: neutral
+------------------------------------------------------------------------
+[OK] Message  : confirm ticket assigned ticket number
+     Actual   : neutral
+     Predicted: neutral
+------------------------------------------------------------------------
+[OK] Message  : billing incorrect charged twice month
+     Actual   : negative
+     Predicted: negative
+------------------------------------------------------------------------
+[OK] Message  : satisfied plan recommend ticket number
+     Actual   : positive
+     Predicted: positive
+------------------------------------------------------------------------
+[OK] Message  : satisfied plan recommend
+     Actual   : positive
+     Predicted: positive
+------------------------------------------------------------------------
+[OK] Message  : checking scheduled maintenance today
+     Actual   : neutral
+     Predicted: neutral
+------------------------------------------------------------------------
+[OK] Message  : like know available plans
+     Actual   : neutral
+     Predicted: neutral
+------------------------------------------------------------------------
+[OK] Message  : want cancel service quality poor unreliable ticket number respond soon possible
+     Actual   : negative
+     Predicted: negative
+------------------------------------------------------------------------
